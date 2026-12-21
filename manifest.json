@@ -1,0 +1,11 @@
+{
+  "name": "سياق | SIYAQ Agency OS",
+  "short_name": "SIYAQ",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [{"src":"./icon.png","sizes":"512x512","type":"image/png"}],
+  "display": "standalone",
+  "background_color": "#0E0E0E",
+  "theme_color": "#0E0E0E",
+  "description": "Ads & Marketing Agency Management System for SIYAQ (سياق)"
+}
